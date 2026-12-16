@@ -875,7 +875,7 @@ body {
     }
 }
 
-/* Logout button (dashboard top bar) */
+/* Top bar actions (dashboard) */
 .btn-logout {
     background: transparent;
     border: 1px solid var(--danger);
@@ -889,5 +889,31 @@ body {
 }
 .btn-logout:hover {
     background: var(--danger);
-    color: var(--white);
+    color: #fff;
+}
+.btn-sync-online {
+    background: rgba(34, 197, 94, 0.15);
+    border: 1px solid var(--success);
+    color: var(--success);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-left: 10px;
+    transition: all 0.2s ease;
+}
+.btn-sync-online:hover:not(:disabled) {
+    background: var(--success);
+    color: #fff;
+}
+.btn-sync-online:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.sync-status {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-left: 8px;
+    max-width: 260px;
+    display: inline-block;
 }

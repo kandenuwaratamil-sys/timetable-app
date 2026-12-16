@@ -44,6 +44,54 @@ async function apiSave(data) {
     }
 }
 
+function getAppPayload() {
+    return {
+        classes: App.classes,
+        subjects: App.subjects,
+        teachers: App.teachers,
+        timetables: App.timetables,
+        settings: App.settings,
+        activityLog: App.activityLog
+    };
+}
+
+async function syncToGoogleSheet() {
+    const statusEl = document.getElementById('sync-status');
+    const btn = document.getElementById('btn-sync-online');
+    if (!CONFIG.API_URL || CONFIG.API_URL.includes('YOUR_')) {
+        if (statusEl) statusEl.textContent = 'Set API_URL in app.js first.';
+        alert('Google Apps Script Web App URL is not set (CONFIG.API_URL).');
+        return;
+    }
+    if (btn) btn.disabled = true;
+    if (statusEl) statusEl.textContent = 'Syncing…';
+    try {
+        const res = await fetch(CONFIG.API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(getAppPayload())
+        });
+        const text = await res.text();
+        let json;
+        try {
+            json = JSON.parse(text);
+        } catch (e) {
+            throw new Error('Server returned non-JSON response (check Web App deployment/access).');
+        }
+        if (json.error) {
+            throw new Error(json.error);
+        }
+        if (statusEl) statusEl.textContent = 'Synced ' + new Date().toLocaleTimeString();
+        logActivity('Synced data to Google Sheet');
+    } catch (err) {
+        console.error('Sync to Google Sheet failed:', err);
+        if (statusEl) statusEl.textContent = 'Sync failed';
+        alert('Sync to Google Sheet failed: ' + (err.message || err));
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
+
 async function apiLoad() {
     if (!CONFIG.USE_API || !CONFIG.API_URL) return null;
     try {

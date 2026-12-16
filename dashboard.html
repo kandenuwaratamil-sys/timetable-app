@@ -61,6 +61,8 @@
                 <h1 id="page-title">Dashboard</h1>
                 <div class="user-info">
                     <span id="current-date"></span>
+                    <button class="btn-sync-online" id="btn-sync-online" onclick="syncToGoogleSheet()" title="Save current data to Google Sheet now">☁️ Sync to Google Sheet</button>
+                    <span id="sync-status" class="sync-status" aria-live="polite"></span>
                     <button class="btn-logout" onclick="logout()">Logout</button>
                 </div>
             </header>
