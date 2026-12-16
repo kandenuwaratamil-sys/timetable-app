@@ -11,7 +11,7 @@
 // 5. Paste it into app.js  →  CONFIG.API_URL   and set CONFIG.USE_API = true
 // ============================================================================
 
-const SPREADSHEET_ID = 'YOUR_SPREADSHEET_ID'; // <-- paste your Google Sheet ID here
+const SPREADSHEET_ID = '109T1Z4Dn6PkTBo6LlvY0Qe3_g88Ei474fbr7FfL5B6g'; // <-- Google Sheet ID
 
 const SHEET = {
     CLASSES: 'Classes',
