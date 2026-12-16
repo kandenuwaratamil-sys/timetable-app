@@ -1,75 +1,90 @@
-# Timetable Management System — Live Online with Google Sheets
+# Timetable Management System — Live Online
 
-This is a school timetable management app (teachers, subjects, classes, timetable generator) hosted on **GitHub Pages**, with all data stored live in a **Google Sheet** via **Google Apps Script**.
+This is a school timetable management app (teachers, subjects, classes, timetable generator) hosted on **GitHub Pages**, with data persistence via **localStorage** and optional **Google Sheets** integration via **Google Apps Script**.
+
+## 🌐 Live Site
+
+Your app is live at: **https://kandenuwaratamil-sys.github.io/timetable-app/**
 
 ## What you get
-- `index.html` — Admin login page (entry point)
-- `dashboard.html` — Timetable management dashboard (protected by login)
-- `app.js` — App logic; saves every change to Google Sheets (and keeps a localStorage backup)
-- `styles.css` — Styles
-- `login.js` — Admin login logic
-- `Code.gs` — Google Apps Script backend (deploy this as a web app)
-- `timetable-backup-2026-09-10.json` — Sample backup file
 
-## Step 1: Publish the website on GitHub Pages
+| File | Purpose |
+|------|---------|
+| `index.html` | Admin login page (entry point) |
+| `dashboard.html` | Timetable management dashboard (login-protected) |
+| `app.js` | Timetable logic; saves data to localStorage + optional Google Sheets |
+| `styles.css` | Styling |
+| `login.js` | Admin login validation |
+| `Code.gs` | Google Apps Script backend (optional, for Google Sheets storage) |
+| `timetable-backup-2026-09-10.json` | Sample backup file |
 
-1. Create a new repository on GitHub (e.g. `timetable-app`), set it to **Public**.
-2. Upload all files from this folder to the repository (`index.html`, `dashboard.html`, `app.js`, `styles.css`, `login.js`, `README.md`, etc.).
-3. In GitHub, go to **Settings → Pages**.
-4. Under "Build and deployment", set **Source** to **Deploy from a branch**, branch `main` (or `master`), folder `/ (root)`.
-5. Click **Save**. Your site will be live at:
-   `https://<your-username>.github.io/timetable-app/`
+## Step 1: Access the Live Site
 
-> **Note:** GitHub Pages hosts the *code* (static files). It cannot receive data writes from the browser. That's why live data is stored in Google Sheets (Step 2).
+1. Open: **https://kandenuwaratamil-sys.github.io/timetable-app/**
+2. You'll see the Admin Login page
 
-## Step 2: Set up live data storage (Google Sheets + Apps Script)
-
-1. Create a new Google Sheet (any name). Copy its ID from the URL:
-   `https://docs.google.com/spreadsheets/d/<SHEET_ID>/edit` → the `<SHEET_ID>` part.
-2. Go to https://script.google.com/ → **New project**.
-3. Delete the default code and paste the contents of `Code.gs`.
-4. Replace `YOUR_SPREADSHEET_ID` with your actual Sheet ID.
-5. **Deploy:** Click **Deploy → New deployment** → Select type **Web App**:
-   - Execute as: **Me**
-   - Who has access: **Anyone**
-6. Click **Deploy**. Copy the **Deployment URL** (ends in `/exec`).
-7. Open `app.js` and update the `CONFIG` block:
-
-```js
-const CONFIG = {
-    API_URL: 'https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec',
-    USE_API: true,
-    LOCAL_KEY: 'timetableApp'
-};
-```
-
-8. Save and push `app.js` to GitHub. Now every change you make in the timetable app is saved live to your Google Sheet, and loads automatically when you open the site.
-
-Your data will appear in separate sheets: `Classes`, `Subjects`, `Teachers`, `Timetables`, `Settings`, `ActivityLog`.
-
-## Step 3: Admin login
-
-Open your GitHub Pages URL. You land on `index.html` (login).
+## Step 2: Admin Login
 
 Default credentials (change them in `login.js`):
 - **Username:** `admin`
 - **Password:** `admin123`
 
-After signing in you are redirected to `dashboard.html` (the timetable app). Use the **Logout** button in the top bar to return to the login screen.
+After signing in, you're redirected to the dashboard (`dashboard.html`). Use the **Logout** button to return to the login screen.
 
-> ⚠️ Security note: The login credentials are currently stored in `login.js` (client-side). This is fine for a small school admin tool, but for sensitive data use proper server-side authentication.
+## Step 3: Data Storage (How it works)
 
-## How data stays "live"
-- Every `saveData()` call in `app.js` POSTs the full state to the Apps Script web app, which writes it to Google Sheets.
-- On load, `loadData()` fetches from Google Sheets; if the API isn't configured, it falls back to `localStorage` so the app still works offline.
-- You can also **Export All Data** (downloads JSON) and **Import Data** (uploads JSON) from the Settings page.
+### Option A: localStorage (Default — Works Immediately ✅)
+- Every change (teachers, subjects, classes, timetable, settings) is saved to your browser's **localStorage**
+- Data persists across browser sessions on the same device
+- Tested and working on the live site
 
-## Files at a glance
-| File | Purpose |
-|------|---------|
-| `index.html` | Admin login page (site entry) |
-| `dashboard.html` | Timetable dashboard (login-protected) |
-| `app.js` | Timetable logic + online save/load |
-| `styles.css` | Styling |
-| `login.js` | Login validation |
-| `Code.gs` | Google Apps Script backend (deploy to web app) |
+### Option B: Google Sheets (Optional — Manual Setup Required)
+For true online data storage that syncs across all devices, set up Google Sheets + Google Apps Script:
+
+1. **Create a Google Sheet** — copy its ID from the URL (`.../d/<SHEET_ID>/edit`)
+2. **Open Apps Script** — go to https://script.google.com/ → New project
+3. **Paste Code.gs** — replace `YOUR_SPREADSHEET_ID` with your actual Sheet ID
+4. **Deploy as Web App** — Deploy → New deployment → Web App:
+   - Execute as: **Me**
+   - Who has access: **Anyone**
+5. **Copy the deployment URL** (ends in `/exec`)
+6. **Update `app.js`** — set `CONFIG.API_URL` and `CONFIG.USE_API = true`
+7. **Push to GitHub** — GitHub Pages will auto-deploy
+
+Your data will appear in sheets: `Classes`, `Subjects`, `Teachers`, `Timetables`, `Settings`, `ActivityLog`.
+
+> ⚠️ **Note:** Google Apps Script web apps may have CORS restrictions when called from GitHub Pages. If the API doesn't work, data still saves to localStorage and the app remains fully functional. You can also use **Export All Data** / **Import Data** from Settings to manually backup/restore JSON files.
+
+## Step 4: Admin Credentials Security
+
+⚠️ The login credentials are stored in `login.js` (client-side). Change them in `login.js`:
+```js
+const ADMIN_CREDENTIALS = {
+    username: 'admin',
+    password: 'admin123'
+};
+```
+
+For sensitive data, consider using proper server-side authentication.
+
+## Features
+
+- ✅ Admin login with session protection
+- ✅ Teacher management (add, edit, delete)
+- ✅ Subject management with colors and teacher assignments
+- ✅ Class management with sections and rooms
+- ✅ Timetable creation (by class or by teacher)
+- ✅ Auto-generate timetable
+- ✅ Period limits configuration
+- ✅ School settings (name, academic year, time slots)
+- ✅ Export/Import data (JSON backup)
+- ✅ Activity log
+- ✅ Print timetable
+- ✅ Data persists in localStorage
+- 🔄 Optional Google Sheets integration (see Step 3)
+
+## GitHub Repository
+
+https://github.com/kandenuwaratamil-sys/timetable-app
+
+All changes pushed to GitHub are automatically deployed via GitHub Pages.
