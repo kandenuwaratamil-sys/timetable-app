@@ -36,7 +36,6 @@ async function apiSave(data) {
     try {
         await fetch(CONFIG.API_URL, {
             method: 'POST',
-            mode: 'cors',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(data)
         });
@@ -48,7 +47,7 @@ async function apiSave(data) {
 async function apiLoad() {
     if (!CONFIG.USE_API || !CONFIG.API_URL) return null;
     try {
-        const res = await fetch(CONFIG.API_URL, { mode: 'cors' });
+        const res = await fetch(CONFIG.API_URL);
         const data = await res.json();
         if (data && !data.error) return data;
     } catch (err) {
