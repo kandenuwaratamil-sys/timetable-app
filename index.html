@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Login — Timetable Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --cyan:        #00AEEF;
+      --cyan-dark:   #0077B6;
+      --navy:        #023E8A;
+      --navy-deep:   #011F5B;
+      --sky:         #CAF0F8;
+      --white:       #FFFFFF;
+      --gold:        #C9A84C;
+      --text-light:  rgba(255,255,255,0.85);
+      --text-muted:  rgba(255,255,255,0.5);
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Nunito', sans-serif;
+      overflow: hidden;
+    }
+
+    body {
+      background: var(--navy-deep);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .bg-mesh {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .bg-mesh::before {
+      content: '';
+      position: absolute;
+      width: 900px; height: 900px;
+      top: -300px; left: -200px;
+      background: radial-gradient(circle, rgba(0,174,239,0.18) 0%, transparent 65%);
+      animation: drift1 12s ease-in-out infinite alternate;
+    }
+    .bg-mesh::after {
+      content: '';
+      position: absolute;
+      width: 700px; height: 700px;
+      bottom: -200px; right: -100px;
+      background: radial-gradient(circle, rgba(2,62,138,0.35) 0%, transparent 65%);
+      animation: drift2 15s ease-in-out infinite alternate;
+    }
+    @keyframes drift1 {
+      from { transform: translate(0,0) scale(1); }
+      to   { transform: translate(60px, 40px) scale(1.1); }
+    }
+    @keyframes drift2 {
+      from { transform: translate(0,0) scale(1); }
+      to   { transform: translate(-40px, -30px) scale(1.08); }
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(0,174,239,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,174,239,0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb-1 {
+      width: 320px; height: 320px;
+      top: 5%; right: 10%;
+      background: radial-gradient(circle, rgba(0,119,182,0.22), transparent 70%);
+      animation: float1 8s ease-in-out infinite;
+    }
+    .orb-2 {
+      width: 200px; height: 200px;
+      bottom: 15%; left: 8%;
+      background: radial-gradient(circle, rgba(0,174,239,0.15), transparent 70%);
+      animation: float2 11s ease-in-out infinite;
+    }
+    .orb-3 {
+      width: 140px; height: 140px;
+      top: 60%; right: 5%;
+      background: radial-gradient(circle, rgba(201,168,76,0.12), transparent 70%);
+      animation: float1 9s 2s ease-in-out infinite;
+    }
+    @keyframes float1 {
+      0%,100% { transform: translateY(0) scale(1); }
+      50%      { transform: translateY(-25px) scale(1.04); }
+    }
+    @keyframes float2 {
+      0%,100% { transform: translateY(0) scale(1); }
+      50%      { transform: translateY(20px) scale(0.97); }
+    }
+
+    .card {
+      position: relative;
+      z-index: 10;
+      width: 440px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(0,174,239,0.25);
+      border-radius: 24px;
+      padding: 3rem 2.8rem 2.5rem;
+      backdrop-filter: blur(20px);
+      box-shadow:
+        0 0 0 1px rgba(0,174,239,0.08),
+        0 8px 40px rgba(0,0,0,0.45),
+        0 0 80px rgba(0,119,182,0.12),
+        inset 0 1px 0 rgba(255,255,255,0.08);
+      animation: cardIn 0.9s cubic-bezier(0.22,1,0.36,1) both;
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(32px) scale(0.97); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 20%; right: 20%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--gold), var(--cyan), transparent);
+      border-radius: 2px;
+      animation: shimmer 3s linear infinite;
+      background-size: 200% 100%;
+    }
+    @keyframes shimmer {
+      0%   { background-position: -100% 0; }
+      100% { background-position: 200% 0; }
+    }
+
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+      animation: logoIn 1s 0.2s cubic-bezier(0.22,1,0.36,1) both;
+    }
+    @keyframes logoIn {
+      from { opacity: 0; transform: scale(0.7) rotate(-6deg); }
+      to   { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+    .logo-ring {
+      width: 110px; height: 110px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--cyan), var(--navy));
+      box-shadow:
+        0 0 0 4px rgba(0,174,239,0.15),
+        0 8px 32px rgba(0,0,0,0.4),
+        0 0 40px rgba(0,174,239,0.2);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+    }
+    .logo-ring::after {
+      content: '';
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 2px solid rgba(0,174,239,0.35);
+      animation: pulse-ring 2.5s ease-out infinite;
+    }
+    @keyframes pulse-ring {
+      0%   { transform: scale(1); opacity: 0.8; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+
+    .school-name {
+      text-align: center;
+      margin-bottom: 0.35rem;
+      animation: fadeUp 0.8s 0.35s ease both;
+      opacity: 0;
+    }
+    .school-name h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      line-height: 1.45;
+    }
+    .school-name .motto {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin: 1.2rem 0 1.6rem;
+      animation: fadeUp 0.8s 0.45s ease both;
+      opacity: 0;
+    }
+    .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(0,174,239,0.4), transparent);
+    }
+    .divider-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .form-group {
+      margin-bottom: 1.2rem;
+      animation: fadeUp 0.8s ease both;
+      opacity: 0;
+    }
+    .form-group:nth-child(1) { animation-delay: 0.5s; }
+    .form-group:nth-child(2) { animation-delay: 0.62s; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(0,174,239,0.8);
+      margin-bottom: 0.5rem;
+    }
+    .input-wrap {
+      position: relative;
+    }
+    .input-icon {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1rem;
+      pointer-events: none;
+      opacity: 0.55;
+    }
+    input {
+      width: 100%;
+      padding: 0.85rem 1rem 0.85rem 2.8rem;
+      background: rgba(255,255,255,0.05);
+      border: 1.5px solid rgba(0,174,239,0.2);
+      border-radius: 12px;
+      color: var(--white);
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+      letter-spacing: 0.04em;
+    }
+    input::placeholder { color: rgba(255,255,255,0.25); font-weight: 400; }
+    input:focus {
+      border-color: var(--cyan);
+      background: rgba(0,174,239,0.07);
+      box-shadow: 0 0 0 3px rgba(0,174,239,0.15), 0 2px 12px rgba(0,119,182,0.2);
+    }
+    .eye-btn {
+      position: absolute;
+      right: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: rgba(255,255,255,0.4);
+      font-size: 1rem;
+      transition: color 0.2s;
+      padding: 0;
+      line-height: 1;
+    }
+    .eye-btn:hover { color: var(--cyan); }
+
+    .options-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.6rem;
+      animation: fadeUp 0.8s 0.75s ease both;
+      opacity: 0;
+    }
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      user-select: none;
+    }
+    .remember input[type="checkbox"] {
+      width: 16px; height: 16px;
+      accent-color: var(--cyan);
+      cursor: pointer;
+      padding: 0;
+      background: none;
+      border: none;
+      box-shadow: none;
+    }
+    .forgot {
+      font-size: 0.78rem;
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+    .forgot:hover { color: var(--gold); }
+
+    .btn-login {
+      width: 100%;
+      padding: 1rem;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--cyan-dark) 0%, var(--cyan) 100%);
+      color: var(--white);
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(0,119,182,0.4), 0 0 0 1px rgba(0,174,239,0.3);
+      animation: fadeUp 0.8s 0.85s ease both;
+      opacity: 0;
+    }
+    .btn-login::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent);
+      transition: left 0.5s;
+    }
+    .btn-login:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(0,119,182,0.55), 0 0 0 1px rgba(0,174,239,0.5);
+    }
+    .btn-login:hover::before { left: 100%; }
+    .btn-login:active { transform: translateY(0); }
+
+    .error-msg {
+      display: none;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(220,53,69,0.12);
+      border: 1px solid rgba(220,53,69,0.3);
+      border-radius: 10px;
+      padding: 0.65rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.82rem;
+      color: #ff8080;
+      font-weight: 600;
+      animation: shake 0.4s ease;
+    }
+    .error-msg.show { display: flex; }
+    @keyframes shake {
+      0%,100% { transform: translateX(0); }
+      20%      { transform: translateX(-6px); }
+      40%      { transform: translateX(6px); }
+      60%      { transform: translateX(-4px); }
+      80%      { transform: translateX(4px); }
+    }
+
+    .success-overlay {
+      display: none;
+      position: absolute;
+      inset: 0;
+      border-radius: 24px;
+      background: rgba(2,62,138,0.96);
+      backdrop-filter: blur(8px);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      z-index: 20;
+      animation: fadeIn 0.4s ease;
+    }
+    .success-overlay.show { display: flex; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .success-check { font-size: 3rem; animation: popIn 0.5s cubic-bezier(0.22,1,0.36,1); }
+    @keyframes popIn { from { transform: scale(0); } to { transform: scale(1); } }
+    .success-text {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 0.14em;
+      text-align: center;
+    }
+    .success-sub { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.1em; }
+
+    .card-footer {
+      text-align: center;
+      margin-top: 1.4rem;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      animation: fadeUp 0.8s 1s ease both;
+      opacity: 0;
+    }
+    .card-footer span { color: rgba(0,174,239,0.6); }
+
+    @media (max-width: 480px) {
+      .card { width: 92vw; padding: 2.2rem 1.6rem 2rem; }
+      .school-name h1 { font-size: 0.78rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="card">
+    <div class="success-overlay" id="successOverlay">
+      <div class="success-check">&#9989;</div>
+      <div class="success-text">Welcome, Administrator</div>
+      <div class="success-sub">Redirecting to dashboard…</div>
+    </div>
+
+    <div class="logo-wrap">
+      <div class="logo-ring" aria-label="School logo">&#127968;</div>
+    </div>
+    <div class="school-name">
+      <h1>GP/MT/RAT/Kandenuwara Tamil Maha Vidyalaya</h1>
+      <div class="motto">Timetable Management System</div>
+    </div>
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Admin Sign In</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <form id="login-form" novalidate>
+      <div id="error-msg" class="error-msg" role="alert">
+        <span>&#9888;</span> Invalid username or password.
+      </div>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <div class="input-wrap">
+          <span class="input-icon">&#128100;</span>
+          <input type="text" id="username" name="username" placeholder="Admin username" autocomplete="username" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <div class="input-wrap">
+          <span class="input-icon">&#128274;</span>
+          <input type="password" id="password" name="password" placeholder="Admin password" autocomplete="current-password" required />
+          <button type="button" class="eye-btn" aria-label="Toggle password visibility">&#128065;&#8205;&#128475;</button>
+        </div>
+      </div>
+      <div class="options-row">
+        <label class="remember">
+          <input type="checkbox" id="remember" /> Remember me
+        </label>
+        <a href="#" class="forgot">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn-login">Sign In</button>
+    </form>
+
+    <div class="card-footer">
+      <span>Admin access only</span> &bull; Timetable Management System
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,1284 @@
+{
+  "teachers": [
+    {
+      "id": "1788945512605",
+      "name": "Manoharan Mayuran",
+      "email": "somasegarammanoharan@gmail.com",
+      "phone": "0775000224",
+      "subjects": [
+        "1788945637125",
+        "1789020782445",
+        "1789020805973"
+      ],
+      "assignedClass": "1788945546309"
+    },
+    {
+      "id": "1789021754029",
+      "name": "S.Niranjala",
+      "email": "niranjala@gmail.com",
+      "phone": "-",
+      "subjects": [
+        "1789020696989"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789021795901",
+      "name": "G.Keerthana",
+      "email": "keerthana@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020638709"
+      ],
+      "assignedClass": "1788945570533"
+    },
+    {
+      "id": "1789021975461",
+      "name": "B.vithusha",
+      "email": "vithu@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945672845"
+      ],
+      "assignedClass": "1788945578957"
+    },
+    {
+      "id": "1789021998661",
+      "name": "S.Kugaraja",
+      "email": "kuagraja@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945672845"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789022333901",
+      "name": "K.Kamaladhashan",
+      "email": "kamal@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945657269"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789022410686",
+      "name": "J.Vasanth",
+      "email": "vasanth@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020747005"
+      ],
+      "assignedClass": "1788945558557"
+    },
+    {
+      "id": "1789022450581",
+      "name": "K.Puwaneshwaran",
+      "email": "puwi@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945739301",
+        "1789020622141"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789022481301",
+      "name": "P.Nirai Selvan",
+      "email": "nir@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020670869"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789022507613",
+      "name": "R.Devika",
+      "email": "devi@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020622141"
+      ],
+      "assignedClass": "1788945589125"
+    },
+    {
+      "id": "1789022540853",
+      "name": "N.Menaka",
+      "email": "menu@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945719701"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1789022579709",
+      "name": "A.K.Jezliya",
+      "email": "jez@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945739301",
+        "1789020622141"
+      ],
+      "assignedClass": "1788945532053"
+    },
+    {
+      "id": "1789022678189",
+      "name": "A.Thiruchelvi",
+      "email": "thiru@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945719701"
+      ],
+      "assignedClass": "1788945538957"
+    },
+    {
+      "id": "1789022705621",
+      "name": "P.Dusyathini",
+      "email": "dus@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1788945699581"
+      ],
+      "assignedClass": "1788945603573"
+    },
+    {
+      "id": "12",
+      "name": "W.S.D.Wijekoon",
+      "email": "sula@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020650301"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "11",
+      "name": "S.Saranya",
+      "email": "sara@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020721981"
+      ],
+      "assignedClass": ""
+    },
+    {
+      "id": "1324",
+      "name": "S.Sudeshini",
+      "email": "sude@gmail.com",
+      "phone": "",
+      "subjects": [
+        "1789020805973",
+        "1789026742310"
+      ],
+      "assignedClass": "1788945552477"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "1788945637125",
+      "code": "1",
+      "name": "Information Communication Technology",
+      "duration": 40,
+      "color": "#289ae6"
+    },
+    {
+      "id": "1788945657269",
+      "code": "2",
+      "name": "Science",
+      "duration": 40,
+      "color": "#2d7f9a"
+    },
+    {
+      "id": "1788945672845",
+      "code": "3",
+      "name": "Maths",
+      "duration": 40,
+      "color": "#2d6580"
+    },
+    {
+      "id": "1788945699581",
+      "code": "4",
+      "name": "English",
+      "duration": 40,
+      "color": "#79c7fb"
+    },
+    {
+      "id": "1788945719701",
+      "code": "5",
+      "name": "Tamil",
+      "duration": 40,
+      "color": "#092334"
+    },
+    {
+      "id": "1788945739301",
+      "code": "6",
+      "name": "History",
+      "duration": 40,
+      "color": "#6cc1f9"
+    },
+    {
+      "id": "1789020622141",
+      "code": "7",
+      "name": "Geography",
+      "duration": 40,
+      "color": "#51d2b2"
+    },
+    {
+      "id": "1789020638709",
+      "code": "8",
+      "name": "Civics",
+      "duration": 40,
+      "color": "#92f2e2"
+    },
+    {
+      "id": "1789020650301",
+      "code": "10",
+      "name": "Sinhala",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789020670869",
+      "code": "11",
+      "name": "Art",
+      "duration": 40,
+      "color": "#8cf2c6"
+    },
+    {
+      "id": "1789020696989",
+      "code": "12",
+      "name": "Music",
+      "duration": 40,
+      "color": "#7ff77d"
+    },
+    {
+      "id": "1789020721981",
+      "code": "13",
+      "name": "Dance",
+      "duration": 40,
+      "color": "#2fd123"
+    },
+    {
+      "id": "1789020747005",
+      "code": "14",
+      "name": "Christianity",
+      "duration": 40,
+      "color": "#95e916"
+    },
+    {
+      "id": "1789020782445",
+      "code": "15",
+      "name": "P.T.S",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789020805973",
+      "code": "16",
+      "name": "H.P.T",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789020826781",
+      "code": "17",
+      "name": "Saivanery",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789020854053",
+      "code": "18",
+      "name": "Islam",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789020906373",
+      "code": "19",
+      "name": "Roman Catholicam",
+      "duration": 40,
+      "color": "#3498db"
+    },
+    {
+      "id": "1789026742310",
+      "code": "20",
+      "name": "Commerce",
+      "duration": 40,
+      "color": "#60a4d2"
+    }
+  ],
+  "classes": [
+    {
+      "id": "1788945532053",
+      "name": "6",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "1"
+    },
+    {
+      "id": "1788945538957",
+      "name": "7A",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "2"
+    },
+    {
+      "id": "1788945546309",
+      "name": "7B",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "3"
+    },
+    {
+      "id": "1788945552477",
+      "name": "8",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "4"
+    },
+    {
+      "id": "1788945558557",
+      "name": "9",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "5"
+    },
+    {
+      "id": "1788945570533",
+      "name": "10A",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "6"
+    },
+    {
+      "id": "1788945578957",
+      "name": "10B",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "7"
+    },
+    {
+      "id": "1788945589125",
+      "name": "11",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "8"
+    },
+    {
+      "id": "1788945595101",
+      "name": "12",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "9"
+    },
+    {
+      "id": "1788945603573",
+      "name": "13",
+      "section": "Secondary",
+      "capacity": 40,
+      "room": "10"
+    }
+  ],
+  "timetables": {
+    "1788945532053": {
+      "Monday": {
+        "1": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "2": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022579709"
+        },
+        "3": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "5": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021975461"
+        },
+        "6": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "7": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022540853"
+        },
+        "8": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022450581"
+        }
+      },
+      "Tuesday": {
+        "1": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "2": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022579709"
+        },
+        "3": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "4": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "5": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "6": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "7": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "8": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        }
+      },
+      "Wednesday": {
+        "1": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "2": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022579709"
+        },
+        "3": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "5": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021998661"
+        },
+        "6": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "7": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022678189"
+        },
+        "8": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022450581"
+        }
+      },
+      "Thursday": {
+        "1": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "2": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022579709"
+        },
+        "3": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "4": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "5": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "6": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "7": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "8": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        }
+      },
+      "Friday": {
+        "1": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "2": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022579709"
+        },
+        "3": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "5": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021975461"
+        },
+        "6": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "7": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022540853"
+        },
+        "8": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022450581"
+        }
+      }
+    },
+    "1788945538957": {
+      "Monday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "3": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021975461"
+        },
+        "4": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "5": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022540853"
+        },
+        "6": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022450581"
+        },
+        "7": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022507613"
+        },
+        "8": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        }
+      },
+      "Tuesday": {
+        "1": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "2": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "3": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "4": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "5": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "6": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "7": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "8": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021998661"
+        }
+      },
+      "Wednesday": {
+        "1": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "2": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022678189"
+        },
+        "3": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "4": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022450581"
+        },
+        "5": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "6": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "7": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "8": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        }
+      },
+      "Thursday": {
+        "1": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "5": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021975461"
+        },
+        "6": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "7": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022540853"
+        },
+        "8": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        }
+      },
+      "Friday": {
+        "1": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022507613"
+        },
+        "2": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "3": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "4": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "5": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "6": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "7": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "8": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        }
+      }
+    },
+    "1788945546309": {
+      "Monday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "5": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        },
+        "6": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021975461"
+        },
+        "7": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "8": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022540853"
+        }
+      },
+      "Tuesday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022450581"
+        },
+        "5": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022507613"
+        },
+        "6": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "7": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "8": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        }
+      },
+      "Wednesday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "5": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "6": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "7": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "8": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        }
+      },
+      "Thursday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1788945672845",
+          "teacherId": "1789021998661"
+        },
+        "5": {
+          "subjectId": "1788945699581",
+          "teacherId": "1789022705621"
+        },
+        "6": {
+          "subjectId": "1788945719701",
+          "teacherId": "1789022678189"
+        },
+        "7": {
+          "subjectId": "1788945739301",
+          "teacherId": "1789022579709"
+        },
+        "8": {
+          "subjectId": "1789020622141",
+          "teacherId": "1789022450581"
+        }
+      },
+      "Friday": {
+        "1": {
+          "subjectId": "1788945637125",
+          "teacherId": "1788945512605"
+        },
+        "2": {
+          "subjectId": "1789020782445",
+          "teacherId": "1788945512605"
+        },
+        "3": {
+          "subjectId": "1789020805973",
+          "teacherId": "1788945512605"
+        },
+        "4": {
+          "subjectId": "1789020638709",
+          "teacherId": "1789021795901"
+        },
+        "5": {
+          "subjectId": "1789020670869",
+          "teacherId": "1789022481301"
+        },
+        "6": {
+          "subjectId": "1789020696989",
+          "teacherId": "1789021754029"
+        },
+        "7": {
+          "subjectId": "1789020747005",
+          "teacherId": "1789022410686"
+        },
+        "8": {
+          "subjectId": "1788945657269",
+          "teacherId": "1789022333901"
+        }
+      }
+    },
+    "1788945552477": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945558557": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945570533": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945578957": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945589125": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945595101": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    },
+    "1788945603573": {
+      "Monday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Tuesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Wednesday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Thursday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      },
+      "Friday": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null
+      }
+    }
+  },
+  "settings": {
+    "schoolName": "MT/Kandenuwara Tamil Maha Vidyalayam",
+    "academicYear": "2026",
+    "numPeriods": 8,
+    "startTime": "07:45",
+    "periodDuration": 40,
+    "breakDuration": 20,
+    "selectedDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ]
+  },
+  "exportedAt": "2026-09-10T07:54:14.445Z"
+}
