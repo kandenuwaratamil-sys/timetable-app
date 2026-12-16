@@ -1,17 +1,20 @@
 // ============================================================================
 // GOOGLE APPS SCRIPT BACKEND — Timetable Management System
 // ============================================================================
+// Sheet (data storage, target):
+//   https://docs.google.com/spreadsheets/d/1oR9XzAe4OUxKR-VPkP_BKYIfG2cHuGabEx_V19gGcAc/edit?usp=sharing
+// Recommended: sign in to Apps Script / deploy as the Google account that owns this Sheet
+// (e.g. kandenuwaratamil@gmail.com). Deploy as Web App: Execute as Me, Who has access: Anyone.
+//
 // HOW TO DEPLOY:
-// 1. Go to https://script.google.com/  →  New project
-// 2. Paste this code, replace SPREADSHEET_ID below with your Google Sheet ID
-// 3. Deploy → "New deployment" → Select type: Web App
-//    - Execute as: Me
-//    - Who has access: Anyone
-// 4. Copy the deployment URL (looks like .../macros/s/.../exec)
-// 5. Paste it into app.js  →  CONFIG.API_URL   and set CONFIG.USE_API = true
+// 1. Go to https://script.google.com/ → New project (under the correct Google account)
+// 2. Paste this code (SPREADSHEET_ID already set below)
+// 3. Deploy → New deployment → Web app (Execute as: Me, Access: Anyone)
+// 4. Copy the deployment URL (.../macros/s/.../exec)
+// 5. Put it in app.js → CONFIG.API_URL and set CONFIG.USE_API = true
 // ============================================================================
 
-const SPREADSHEET_ID = '109T1Z4Dn6PkTBo6LlvY0Qe3_g88Ei474fbr7FfL5B6g'; // <-- Google Sheet ID
+const SPREADSHEET_ID = '1oR9XzAe4OUxKR-VPkP_BKYIfG2cHuGabEx_V19gGcAc'; // kandenuwaratamil@gmail.com sheet
 
 const SHEET = {
     CLASSES: 'Classes',
