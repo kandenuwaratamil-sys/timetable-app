@@ -25,7 +25,7 @@ const CONFIG = {
     // ================================================================
     // 1. Deploy Code.gs as a Web App (Execute as: Me | Who has access: Anyone)
     // 2. Paste the deployment URL below:
-    API_URL: 'https://script.google.com/macros/s/AKfycbyDGnFHBDYHtgnlXVv1Ut-jkeMcufeptJIwQh6cZjcOWtV3Zw9JDyQvK9XGBqMtHxtk/exec',
+    API_URL: 'https://script.google.com/macros/s/AKfycbx0enoQSA2S3mTosC3op12zOhf-TbPij8TFWyaEyxU6UxB7YUuKCTuMtYL4gvrxsKi79g/exec',
     // Set true to save every change to Google Sheets; false = localStorage only
     USE_API: true,
     LOCAL_KEY: 'timetableApp'
